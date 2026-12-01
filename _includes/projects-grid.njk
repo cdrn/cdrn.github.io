@@ -3,7 +3,7 @@
     <li class="project-list-item">
       <a href="{{ project.url }}" class="project-list-title">{{ project.data.title }}</a>
       {% if project.data.byline %}
-        <div class="project-list-byline">{{ project.data.byline }}</div>
+        <span class="project-list-byline">{{ project.data.byline }}</span>
       {% endif %}
     </li>
   {% endfor %}
